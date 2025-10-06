@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', function() {
             'cafe-bliss': {
                 title: 'Cafe Bliss',
                 category: 'カフェ',
-                image: 'https://via.placeholder.com/800x400/2563eb/ffffff?text=Cafe+Bliss+Detail',
+                image: 'images/portfolio/cafe-bliss-preview.png',
                 description: '落ち着いた雰囲気のカフェ「Cafe Bliss」のWebサイトを制作しました。リラックスできる空間をWebサイトでも表現し、お客様に心地よい時間を提供できるよう心がけました。',
                 features: [
                     'レスポンシブデザイン対応',
@@ -87,7 +87,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     'SEO最適化'
                 ],
                 technologies: ['HTML5', 'CSS3', 'JavaScript', 'PHP'],
-                url: '#',
+                url: 'https://ohtakaisei.github.io/cafe_1/',
                 period: '制作期間: 5日間'
             },
             'sakura-restaurant': {
