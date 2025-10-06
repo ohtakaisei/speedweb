@@ -81,9 +81,9 @@ document.addEventListener('DOMContentLoaded', function() {
                 features: [
                     'レスポンシブデザイン対応',
                     'メニュー表示機能',
-                    'オンライン予約システム',
-                    'ブログ機能',
-                    'SNS連携',
+                    'お問い合わせフォーム',
+                    'アクセス情報',
+                    'ギャラリー表示',
                     'SEO最適化'
                 ],
                 technologies: ['HTML5', 'CSS3', 'JavaScript', 'PHP'],
@@ -94,14 +94,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 title: 'Sakura Restaurant',
                 category: 'レストラン',
                 image: 'https://via.placeholder.com/800x400/f59e0b/ffffff?text=Sakura+Restaurant+Detail',
-                description: '和食レストラン「Sakura Restaurant」の上品な雰囲気を表現したWebサイトです。料理の美しさを際立たせるデザインと、お客様が予約しやすいユーザーインターフェースを実現しました。',
+                description: '和食レストラン「Sakura Restaurant」の上品な雰囲気を表現したWebサイトです。料理の美しさを際立たせるデザインで、お客様に魅力的な情報を提供します。',
                 features: [
                     '和風デザイン',
                     '料理写真ギャラリー',
-                    'オンライン予約システム',
                     'メニュー表示機能',
                     'アクセス情報',
-                    'お客様の声'
+                    'お客様の声',
+                    'お問い合わせフォーム'
                 ],
                 technologies: ['HTML5', 'CSS3', 'JavaScript', 'WordPress'],
                 url: '#',
@@ -111,14 +111,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 title: 'Boutique Style',
                 category: '個人店舗',
                 image: 'https://via.placeholder.com/800x400/1f2937/ffffff?text=Boutique+Style+Detail',
-                description: 'ファッションブティック「Boutique Style」の洗練されたデザインのWebサイトです。商品の魅力を最大限に引き出し、オンラインショップとしても機能する実用的なサイトを制作しました。',
+                description: 'ファッションブティック「Boutique Style」の洗練されたデザインのWebサイトです。商品の魅力を最大限に引き出し、お客様に魅力的な情報を提供するサイトを制作しました。',
                 features: [
-                    'EC機能（ショッピングカート）',
-                    '商品管理システム',
-                    '決済システム連携',
-                    '在庫管理',
-                    '会員登録機能',
-                    'お気に入り機能'
+                    '商品紹介ページ',
+                    'ギャラリー表示',
+                    'お問い合わせフォーム',
+                    'アクセス情報',
+                    '会社概要',
+                    'お客様の声'
                 ],
                 technologies: ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'MySQL'],
                 url: '#',
@@ -128,14 +128,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 title: 'Beauty Salon',
                 category: 'サービス業',
                 image: 'https://via.placeholder.com/800x400/10b981/ffffff?text=Beauty+Salon+Detail',
-                description: '美容サロン「Beauty Salon」の上質なサービスを表現したWebサイトです。予約システムと組み合わせた実用的なサイトで、お客様の利便性を向上させました。',
+                description: '美容サロン「Beauty Salon」の上質なサービスを表現したWebサイトです。お客様に魅力的な情報を提供する実用的なサイトを制作しました。',
                 features: [
-                    'オンライン予約システム',
                     '施術ギャラリー',
                     '料金表表示',
                     'スタイリスト紹介',
                     'お客様の声',
-                    'ブログ機能'
+                    'お問い合わせフォーム',
+                    'アクセス情報'
                 ],
                 technologies: ['HTML5', 'CSS3', 'JavaScript', 'WordPress'],
                 url: '#',
@@ -145,14 +145,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 title: 'Urban Coffee',
                 category: 'カフェ',
                 image: 'https://via.placeholder.com/800x400/8b5cf6/ffffff?text=Urban+Coffee+Detail',
-                description: 'モダンな都市型カフェ「Urban Coffee」のトレンドを意識した洗練されたデザインのWebサイトです。SNS連携とブログ機能でお客様とのコミュニケーションを促進します。',
+                description: 'モダンな都市型カフェ「Urban Coffee」のトレンドを意識した洗練されたデザインのWebサイトです。お客様に魅力的な情報を提供します。',
                 features: [
                     'モダンデザイン',
-                    'SNS連携',
-                    'ブログ機能',
                     'メニュー表示',
                     'イベント情報',
-                    'オンライン予約'
+                    'お問い合わせフォーム',
+                    'アクセス情報',
+                    'ギャラリー表示'
                 ],
                 technologies: ['HTML5', 'CSS3', 'JavaScript', 'WordPress'],
                 url: '#',
@@ -169,7 +169,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     'アクセス情報',
                     'お客様の声',
                     'イベント情報',
-                    'オンライン予約'
+                    'お問い合わせフォーム'
                 ],
                 technologies: ['HTML5', 'CSS3', 'JavaScript', 'WordPress'],
                 url: '#',
