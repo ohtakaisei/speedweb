@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポートフォリオ - SpeedWeb</title>
+    <meta name="description" content="SpeedWebの制作実績をご紹介。カフェ、レストラン、個人店舗など様々な業種のWebサイト制作事例を掲載しています。">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1><a href="index.html">SpeedWeb</a></h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html#features">特徴</a></li>
+                    <li><a href="index.html#pricing">料金</a></li>
+                    <li><a href="index.html#process">制作の流れ</a></li>
+                    <li><a href="portfolio.html" class="active">ポートフォリオ</a></li>
+                    <li><a href="index.html#contact">お問い合わせ</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- メインビジュアル -->
+    <section class="portfolio-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">制作実績</h1>
+                <p class="hero-subtitle">お客様のビジネスを成功に導くWebサイト</p>
+                <p class="hero-description">カフェ、レストラン、個人店舗など、様々な業種のお客様にご満足いただいている制作実績をご紹介します。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- フィルター -->
+    <section class="portfolio-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">すべて</button>
+                <button class="filter-btn" data-filter="cafe">カフェ</button>
+                <button class="filter-btn" data-filter="restaurant">レストラン</button>
+                <button class="filter-btn" data-filter="shop">個人店舗</button>
+                <button class="filter-btn" data-filter="service">サービス業</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ポートフォリオグリッド -->
+    <section class="portfolio-grid-section">
+        <div class="container">
+            <div class="portfolio-grid">
+                <!-- カフェ事例1 -->
+                <div class="portfolio-item" data-category="cafe">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/400x300/2563eb/ffffff?text=Cafe+Bliss" alt="Cafe Bliss">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-primary" data-modal="cafe-bliss">詳細を見る</a>
+                                    <a href="#" class="btn btn-secondary" target="_blank">サイトを見る</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-category">カフェ</div>
+                            <h3 class="portfolio-title">Cafe Bliss</h3>
+                            <p class="portfolio-description">落ち着いた雰囲気のカフェ。リラックスできる空間をWebサイトでも表現しました。</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">レスポンシブ</span>
+                                <span class="tag">メニュー表示</span>
+                                <span class="tag">予約システム</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- レストラン事例1 -->
+                <div class="portfolio-item" data-category="restaurant">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/400x300/f59e0b/ffffff?text=Sakura+Restaurant" alt="Sakura Restaurant">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-primary" data-modal="sakura-restaurant">詳細を見る</a>
+                                    <a href="#" class="btn btn-secondary" target="_blank">サイトを見る</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-category">レストラン</div>
+                            <h3 class="portfolio-title">Sakura Restaurant</h3>
+                            <p class="portfolio-description">和食レストランの上品な雰囲気を表現。料理の美しさを際立たせるデザインです。</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">和風デザイン</span>
+                                <span class="tag">料理写真</span>
+                                <span class="tag">オンライン予約</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 個人店舗事例1 -->
+                <div class="portfolio-item" data-category="shop">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/400x300/1f2937/ffffff?text=Boutique+Style" alt="Boutique Style">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-primary" data-modal="boutique-style">詳細を見る</a>
+                                    <a href="#" class="btn btn-secondary" target="_blank">サイトを見る</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-category">個人店舗</div>
+                            <h3 class="portfolio-title">Boutique Style</h3>
+                            <p class="portfolio-description">ファッションブティックの洗練されたデザイン。商品の魅力を最大限に引き出します。</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">EC機能</span>
+                                <span class="tag">商品管理</span>
+                                <span class="tag">決済システム</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- サービス業事例1 -->
+                <div class="portfolio-item" data-category="service">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/400x300/10b981/ffffff?text=Beauty+Salon" alt="Beauty Salon">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-primary" data-modal="beauty-salon">詳細を見る</a>
+                                    <a href="#" class="btn btn-secondary" target="_blank">サイトを見る</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-category">サービス業</div>
+                            <h3 class="portfolio-title">Beauty Salon</h3>
+                            <p class="portfolio-description">美容サロンの上質なサービスを表現。予約システムと組み合わせた実用的なサイトです。</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">予約システム</span>
+                                <span class="tag">ギャラリー</span>
+                                <span class="tag">料金表</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- カフェ事例2 -->
+                <div class="portfolio-item" data-category="cafe">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/400x300/8b5cf6/ffffff?text=Urban+Coffee" alt="Urban Coffee">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-primary" data-modal="urban-coffee">詳細を見る</a>
+                                    <a href="#" class="btn btn-secondary" target="_blank">サイトを見る</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-category">カフェ</div>
+                            <h3 class="portfolio-title">Urban Coffee</h3>
+                            <p class="portfolio-description">モダンな都市型カフェ。トレンドを意識した洗練されたデザインです。</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">モダンデザイン</span>
+                                <span class="tag">SNS連携</span>
+                                <span class="tag">ブログ機能</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- レストラン事例2 -->
+                <div class="portfolio-item" data-category="restaurant">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/400x300/ef4444/ffffff?text=Pizza+Corner" alt="Pizza Corner">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-primary" data-modal="pizza-corner">詳細を見る</a>
+                                    <a href="#" class="btn btn-secondary" target="_blank">サイトを見る</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-category">レストラン</div>
+                            <h3 class="portfolio-title">Pizza Corner</h3>
+                            <p class="portfolio-description">イタリアンレストランの温かみのある雰囲気。家族向けの親しみやすいデザインです。</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">ファミリー向け</span>
+                                <span class="tag">メニュー表示</span>
+                                <span class="tag">アクセス情報</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAセクション -->
+    <section class="portfolio-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>あなたのビジネスに最適なWebサイトを</h2>
+                <p>お客様の業種やご要望に合わせて、最適なWebサイトを制作いたします。</p>
+                <a href="index.html#contact" class="btn btn-primary btn-large">公式LINEで無料相談</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>SpeedWeb</h3>
+                    <p>高速格安WEB制作</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html#features">特徴</a>
+                    <a href="index.html#pricing">料金</a>
+                    <a href="index.html#process">制作の流れ</a>
+                    <a href="portfolio.html">ポートフォリオ</a>
+                    <a href="index.html#contact">お問い合わせ</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SpeedWeb. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- モーダル -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <!-- モーダル内容はJavaScriptで動的に挿入 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="portfolio.js"></script>
+</body>
+</html>
